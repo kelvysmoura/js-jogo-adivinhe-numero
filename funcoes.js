@@ -18,8 +18,8 @@ function podeVotar(nome, sobrenome, idade) {
 }
 
 function checarNumero(numeroDigitado, numeroSecreto) {
-    if (numeroDigitado < 1 || numeroDigitado > 10 || isNaN(numeroDigitado)) {
-        alert("Número inválido! Digite de 1 a 10.");
+    if (numeroDigitado < 1 || isNaN(numeroDigitado)) {
+        alert("Número inválido! Tente novamente.");
         return false;
     } else if (numeroSecreto == numeroDigitado) {
         alert("Parabéns, você acertou");
@@ -35,4 +35,8 @@ function checarNumero(numeroDigitado, numeroSecreto) {
 
 function desejarBoaSorte(nome) {
     alert("Boa sorte, " + nome);
+}
+
+function gerarNumeroSecreto(faixa = 10) {
+    return parseInt(Math.random() * faixa) + 1;
 }
